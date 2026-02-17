@@ -330,7 +330,7 @@ yolo train detect model=yolov10x.pt data=data.yaml imgsz=640 device=0 epochs=100
 **[莊佳樺]**
 - AI 工程師
 - 專長：電腦視覺、AI 代理
-- Github : []
+- Github : [asd00a477@gmail.com]
 - Email：[asd00a477@gmail.com]
 
 ---
