@@ -1,0 +1,5 @@
+__pycache__/
+.env
+en_PP-OCRv4/
+*.onnx
+*.pt
